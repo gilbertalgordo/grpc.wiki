@@ -6,6 +6,8 @@ Welcome to the grpc wiki!
 
 [![CodeQL](https://github.com/gilbertalgordo/grpc/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/gilbertalgordo/grpc/actions/workflows/github-code-scanning/codeql)
 
+[![Microsoft C++ Code Analysis](https://github.com/gilbertalgordo/grpc/actions/workflows/msvc.yml/badge.svg)](https://github.com/gilbertalgordo/grpc/actions/workflows/msvc.yml)
+
 
 
 
