@@ -2,5 +2,10 @@ Welcome to the grpc wiki!
 
 [![Microsoft Defender For Devops](https://github.com/gilbertalgordo/grpc/actions/workflows/defender-for-devops.yml/badge.svg)](https://github.com/gilbertalgordo/grpc/actions/workflows/defender-for-devops.yml)
 
+[![Build and Deploy to GKE](https://github.com/gilbertalgordo/grpc/actions/workflows/google.yml/badge.svg)](https://github.com/gilbertalgordo/grpc/actions/workflows/google.yml)
+
+
+
+
 
 
