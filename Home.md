@@ -4,6 +4,7 @@ Welcome to the grpc wiki!
 
 [![Build and Deploy to GKE](https://github.com/gilbertalgordo/grpc/actions/workflows/google.yml/badge.svg)](https://github.com/gilbertalgordo/grpc/actions/workflows/google.yml)
 
+[![CodeQL](https://github.com/gilbertalgordo/grpc/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/gilbertalgordo/grpc/actions/workflows/github-code-scanning/codeql)
 
 
 
