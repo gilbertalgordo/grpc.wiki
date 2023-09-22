@@ -10,8 +10,7 @@ Welcome to the grpc wiki!
 
 [![pages-build-deployment](https://github.com/gilbertalgordo/grpc/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/gilbertalgordo/grpc/actions/workflows/pages/pages-build-deployment)
 
-
-
+[![PSScriptAnalyzer](https://github.com/gilbertalgordo/grpc/actions/workflows/powershell.yml/badge.svg)](https://github.com/gilbertalgordo/grpc/actions/workflows/powershell.yml)
 
 
 
